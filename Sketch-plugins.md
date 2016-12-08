@@ -5,7 +5,7 @@ This is a running list of helpful Sketch plugins for 18F visual designers. Pleas
   * [Duplicate](https://www.invisionapp.com/craft#duplicate) makes it easier to create rows, columns, and grids of repeated content, and works hand-in-hand with the Data plugin
   * [Library](https://www.invisionapp.com/craft#library) allows you to share colors, styles, and objects between files. ⚠️  It's quite buggy, though, and doesn't work well with symbols.
 
-* [Color Contrast Analyzer] (https://github.com/getflourish/Sketch-Color-Contrast-Analyser) is indispensable for ensuring that the colors used in our designs contrast sufficiently well to conform with [Section 508 guidelines] (http://www.section508.va.gov/support/webdev/7_3.asp).
+* [Color Contrast Analyser] (https://github.com/getflourish/Sketch-Color-Contrast-Analyser) (so Euro!) is indispensable for ensuring that the colors used in our designs contrast sufficiently well to conform with [Section 508 guidelines] (http://www.section508.va.gov/support/webdev/7_3.asp).
 
 * [Font Finder] (http://sketchhunt.com/2016/07/19/font-finder-sketch-plugin-find-change-missing-fonts/) summarizes all of the fonts on a given set of artboards (i.e. sketch "page"), and lets you select layers which contain those fonts.
 
