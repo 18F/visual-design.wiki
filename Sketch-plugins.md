@@ -1,4 +1,4 @@
-This is a running list of helpful Sketch plugins for 18F visual designers. Please keep the list in alphabetical order.
+This is a running list of helpful Sketch plugins for 18F visual designers. Please keep the list in alphabetical order. [Sketch Toolbox](http://sketchtoolbox.com/) is a useful tool for managing plugins from the desktop.
 
 * [Craft](https://www.invisionapp.com/craft) is a collection of plugins by Invision, notably:
   * [Data](https://www.invisionapp.com/craft#data) allows you to incorporate data from web pages, APIs, and other files into your designs
