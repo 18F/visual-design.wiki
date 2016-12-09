@@ -10,3 +10,5 @@ This is a running list of helpful Sketch plugins for 18F visual designers. Pleas
 * [Font Finder] (http://sketchhunt.com/2016/07/19/font-finder-sketch-plugin-find-change-missing-fonts/) summarizes all of the fonts on a given set of artboards (i.e. sketch "page"), and lets you select layers which contain those fonts.
 
 * [Sketch Palettes] (https://github.com/andrewfiorillo/sketch-palettes) is uber handy for sharing colors between Sketch files.
+
+* [User Flows] (https://abynim.github.io/UserFlows/?utm_campaign=Sketch%2BNews&utm_medium=email&utm_source=Sketch_News_29) seems promising.
