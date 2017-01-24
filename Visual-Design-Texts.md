@@ -1,6 +1,6 @@
 Visual design, as a discipline, is a practice spanning hundreds of years. The techniques we use every day are subject to the rigor of continuous evaluation, but have their roots in ancient practice. Far from superficial trend alignment or beautification, visual design structures and focusses our awareness, creating the conditions for communication. As a form of human perceptual design, visual design draws from both human physiological and psychological research — objective phenomena subject to culture, context, and emotion.
 
-The following resources (primarily books) are intended to form a useful introduction to the principles and practice of visual design. A this point, it should be considered a draft.
+The following resources (primarily books) are intended to form a useful introduction to the principles and practice of visual design. At this point, it should be considered a draft.
 
 - - -
 
