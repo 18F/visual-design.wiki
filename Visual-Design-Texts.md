@@ -32,6 +32,7 @@ The following resources (primarily books) are intended to form a useful introduc
 - **Design Writing Research,** Ellen Lupton
 - **Thinking with Type,** Ellen Lupton
 - **Meggs' History of Graphic Design**, Phillip Meggs
+- **The Graphic Artist and His Design Problems,** Josef Müller-Brockmann
 - **Designing Visual Interfaces: Communication Oriented Techniques,** Kevin Mullett, Darrell Sano
 - **A Designer's Art,** Paul Rand
 - **Thoughts on Design,** Paul Rand
@@ -41,4 +42,3 @@ The following resources (primarily books) are intended to form a useful introduc
 - **Let's Talk About Love: Why Other People Have Such Bad Taste,** Carl Wilson
 - **The Wall Street Journal Guide to Information Graphics,** Donna Wong
 - **The Vignelli Canon,** Massimo Vignelli
-- **The Graphic Artist and His Design Problems,** Josef Müller-Brockmann
