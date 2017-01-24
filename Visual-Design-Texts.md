@@ -10,3 +10,34 @@ The following resources (primarily books) are intended to form a useful introduc
 
 **The Elements of Typographic Style** by Robert Bringhurst. A pleasingly precise overview of typographic forms and conventions. It summarizes a complex, subtle tradition nearly as old as human mark-making itself and connects this tradition to the practical details of designing for readability.
 
+- - -
+
+**Favorites and others for consideration**
+
+- **The Interaction of Color,** Josef Albers
+- **A Pattern Language,** Christopher Alexander, Murray Silverstein, and Sara Ishikawa
+- **The Nature of Order,** Christopher Alexander
+- **Graphic Design Theory,** Helen Armstrong
+- **For an Architecture of Reality,** Michael Benedikt
+- **God, Creativity, and Evolution: The Argument from Design(ers),** Michael Benedikt
+- **Notes on Book Design,** Derek Birdsall
+- **Distinction: A Social Critique of the Judgement of Taste,** Pierre Bourdieu
+- **Graphic Design: A New History,** Stephen J. Eskilson
+- **White,** Kenya Hara
+- **Detail In Typography,** Jost Hochuli
+- **Designing Books: Practice and Theory,** Jost Hochuli
+- **Design and Form,** Johannes Itten
+- **Wabi-Sabi for Artists, Designers, Poets & Philosophers,** Leonard Koren
+- **Design Writing Research,** Ellen Lupton
+- **Thinking with Type,** Ellen Lupton
+- **Meggs' History of Graphic Design**, Phillip Meggs
+- **Designing Visual Interfaces: Communication Oriented Techniques,** Kevin Mullett, Darrell Sano
+- **A Designer's Art,** Paul Rand
+- **Thoughts on Design,** Paul Rand
+- **Typographie**, Emil Ruder
+- **Stop Stealing Sheep & Find Out How Type Works,** Erik Spiekermann
+- **The Visual Display of Quantitative Information,** Edward Tufte
+- **Let's Talk About Love: Why Other People Have Such Bad Taste,** Carl Wilson
+- **The Wall Street Journal Guide to Information Graphics,** Donna Wong
+- **The Vignelli Canon,** Massimo Vignelli
+- **The Graphic Artist and His Design Problems,** Josef Müller-Brockmann
