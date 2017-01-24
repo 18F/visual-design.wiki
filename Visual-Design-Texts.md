@@ -4,11 +4,11 @@ The following resources (primarily books) are intended to form a useful introduc
 
 - - -
 
-**Art and Visual Perception** by Rudolf Arnheim. A comprehensive early synthesis of the psychology of perception. It draws from Gestalt psychology, academic research, and personal experience to describe the forces that affect the way humans organize and make sense of visual information.
+**Art and Visual Perception** by Rudolf Arnheim. A comprehensive early synthesis of the psychology of perception. It draws from Gestalt psychology, academic research, and personal experience to describe the forces that affect the ways humans organize and make sense of visual information.
 
 **Grid Systems** by Josef Müller-Brockmann. The Swiss system of alignment that's become ubiquitous since the 1960s. It proposes that repeatable, modular scaffolding patterns of alignment organize visual information and create relationships between elements that are both pleasing and rigorous.
 
-**The Elements of Typographic Style** by Robert Bringhurst. A pleasingly precise overview of typographic forms and conventions. It summarizes a complex, subtle tradition nearly as old as human mark-making itself and connects this tradition to the practical details of designing for readability.
+**The Elements of Typographic Style** by Robert Bringhurst. A pleasingly precise overview of typographic forms and conventions. It summarizes a complex, subtle tradition nearly as old as human mark-making and connects this tradition to the practical details of designing for readability.
 
 - - -
 
