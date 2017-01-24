@@ -27,6 +27,7 @@ The following resources (primarily books) are intended to form a useful introduc
 - **Detail In Typography,** Jost Hochuli
 - **Designing Books: Practice and Theory,** Jost Hochuli
 - **Design and Form,** Johannes Itten
+- **Unjustified Texts: Perspectives on Typography,** Robin Kinross
 - **Wabi-Sabi for Artists, Designers, Poets & Philosophers,** Leonard Koren
 - **Design Writing Research,** Ellen Lupton
 - **Thinking with Type,** Ellen Lupton
