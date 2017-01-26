@@ -18,6 +18,7 @@ The following resources (primarily books) are intended to form a useful introduc
 - **A Pattern Language,** Christopher Alexander, Murray Silverstein, and Sara Ishikawa
 - **The Nature of Order,** Christopher Alexander
 - **Graphic Design Theory,** Helen Armstrong
+- **Picture This: How Pictures Work,** Molly Bang
 - **For an Architecture of Reality,** Michael Benedikt
 - **God, Creativity, and Evolution: The Argument from Design(ers),** Michael Benedikt
 - **Notes on Book Design,** Derek Birdsall
