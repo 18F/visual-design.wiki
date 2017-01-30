@@ -28,6 +28,7 @@ The following resources (primarily books) are intended to form a useful introduc
 - **Bauhaus,** Jeannine Fiedler
 - **Detail In Typography,** Jost Hochuli
 - **Designing Books: Practice and Theory,** Jost Hochuli
+- **Graphic Design Manual,** Armin Hofmann
 - **Design and Form,** Johannes Itten
 - **Point and Line to Plan,** Wassily Kandinsky
 - **Unjustified Texts: Perspectives on Typography,** Robin Kinross
