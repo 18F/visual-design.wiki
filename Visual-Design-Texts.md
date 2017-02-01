@@ -34,6 +34,7 @@ The following resources (for now, books) are intended to form a useful introduct
 - **Concerning the Spiritual in Art,** Wassily Kandinsky
 - **Point and Line to Plane,** Wassily Kandinsky
 - **Unjustified Texts: Perspectives on Typography,** Robin Kinross
+- **Pedagogical Sketchbook,** Paul Klee
 - **Wabi-Sabi for Artists, Designers, Poets & Philosophers,** Leonard Koren
 - **The ABCs of ▲ ■ ●,** Ellen Lupton 
 - **Design Writing Research,** Ellen Lupton
