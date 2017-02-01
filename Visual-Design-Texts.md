@@ -12,7 +12,7 @@ The following resources (for now, books) are intended to form a useful introduct
 
 - - -
 
-**Favorites and others for consideration**
+**Favorites, classics, and others for consideration**
 
 - **The Interaction of Color,** Josef Albers
 - **A Pattern Language,** Christopher Alexander, Murray Silverstein, and Sara Ishikawa
