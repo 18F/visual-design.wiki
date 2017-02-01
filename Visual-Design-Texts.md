@@ -21,6 +21,7 @@ The following resources (primarily books) are intended to form a useful introduc
 - **Picture This: How Pictures Work,** Molly Bang
 - **For an Architecture of Reality,** Michael Benedikt
 - **God, Creativity, and Evolution: The Argument from Design(ers),** Michael Benedikt
+- **Ways of Seeing,** John Berger
 - **Notes on Book Design,** Derek Birdsall
 - **Distinction: A Social Critique of the Judgement of Taste,** Pierre Bourdieu
 - **Graphic Design: A New History,** Stephen J. Eskilson
