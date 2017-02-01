@@ -37,7 +37,7 @@ The following resources (for now, books) are intended to form a useful introduct
 - **Pedagogical Sketchbook,** Paul Klee
 - **Wabi-Sabi for Artists, Designers, Poets & Philosophers,** Leonard Koren
 - **The ABCs of ▲ ■ ●,** Ellen Lupton 
-- **Design Writing Research,** Ellen Lupton
+- **Design Writing Research,** Ellen Lupton and J. Abbott Miller
 - **Thinking with Type,** Ellen Lupton
 - **Meggs' History of Graphic Design**, Phillip Meggs
 - **The Graphic Artist and His Design Problems,** Josef Müller-Brockmann
