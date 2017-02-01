@@ -31,7 +31,7 @@ The following resources (primarily books) are intended to form a useful introduc
 - **Designing Books: Practice and Theory,** Jost Hochuli
 - **Graphic Design Manual,** Armin Hofmann
 - **Design and Form,** Johannes Itten
-- **Point and Line to Plan,** Wassily Kandinsky
+- **Point and Line to Plane,** Wassily Kandinsky
 - **Unjustified Texts: Perspectives on Typography,** Robin Kinross
 - **Wabi-Sabi for Artists, Designers, Poets & Philosophers,** Leonard Koren
 - **The ABCs of ▲ ■ ●,** Ellen Lupton 
