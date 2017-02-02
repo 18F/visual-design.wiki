@@ -36,7 +36,7 @@ The following resources (for now, books) are intended to form a useful introduct
 - **Unjustified Texts: Perspectives on Typography,** Robin Kinross
 - **Pedagogical Sketchbook,** Paul Klee
 - **Wabi-Sabi for Artists, Designers, Poets & Philosophers,** Leonard Koren
-- **Universal Principles of Design,** Williams Lidwell, Kritina Holde, and Jill Butler
+- **Universal Principles of Design,** William Lidwell, Kritina Holde, and Jill Butler
 - **The ABCs of ▲ ■ ●,** Ellen Lupton 
 - **Design Writing Research,** Ellen Lupton and J. Abbott Miller
 - **Thinking with Type,** Ellen Lupton
