@@ -12,6 +12,7 @@ This is a running list of helpful Sketch plugins for 18F visual designers. Pleas
 -  [User Flows] (https://abynim.github.io/UserFlows/?utm_campaign=Sketch%2BNews&utm_medium=email&utm_source=Sketch_News_29) seems like a promising way to build flow diagrams.
 -  [Sketch Find and Replace](https://github.com/mscodemonkey/Sketch-Find-And-Replace) is a decent find and replace for selected layers, artboards, or pages. No regex functionality, though.
 -  [sketch-select-similar-layers](https://github.com/wonderbit/sketch-select-similar-layers) allows you to select layers with similar fill color, border color, border thickness, font and size, opacity, or blending mode — just as you would in Illustrator
+- [Sketch Runner](http://sketchrunner.com/) is like Spotlight for Sketch. Run common tasks, open files, jump to artboards, add and place symbols, run plugins, etc from a simple modal input.
 
 ## Templates
 
