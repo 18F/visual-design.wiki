@@ -1,3 +1,5 @@
+## Plugins
+
 This is a running list of helpful Sketch plugins for 18F visual designers. Please keep the list in alphabetical order. [Sketch Toolbox](http://sketchtoolbox.com/) is a useful tool for managing plugins from the desktop.
 
 * [Craft](https://www.invisionapp.com/craft) is a collection of plugins by Invision, notably:
@@ -12,3 +14,7 @@ This is a running list of helpful Sketch plugins for 18F visual designers. Pleas
 * [Sketch Palettes] (https://github.com/andrewfiorillo/sketch-palettes) is uber handy for sharing colors between Sketch files.
 
 * [User Flows] (https://abynim.github.io/UserFlows/?utm_campaign=Sketch%2BNews&utm_medium=email&utm_source=Sketch_News_29) seems promising.
+
+## Templates
+
+No templates yet!
