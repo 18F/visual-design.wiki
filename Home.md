@@ -1,6 +1,6 @@
 Resources for visual designers and anyone who needs to use visual design resources.
 
-[Here’s a list of helpful **Sketch plugins.**](Sketch-plugins)
+[Here’s a list of **Sketch plugins and templates** we’ve used.](Sketch-plugins)
 
 [Here are acceptable sources for **stock photography.**](Stock-photography-resources)
 
