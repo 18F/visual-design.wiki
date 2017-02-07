@@ -17,3 +17,7 @@ This is a running list of helpful Sketch plugins for 18F visual designers. Pleas
 ## Templates
 
 No templates yet!
+
+## Resources
+
+- [Sketch newsletter](https://sketch.curated.co/) — Monthly tips and resources. Not at all bad.
