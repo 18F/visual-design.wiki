@@ -1,1 +1,7 @@
-Welcome to the visual-design wiki!
+Resources for visual designers and anyone who needs to use visual design resources.
+
+[Here’s a list of helpful **Sketch plugins.**](Sketch-plugins)
+
+[Here are acceptable sources for **stock photography.**](Stock-photography-resources)
+
+[Here are some **books and websites** that address the fundamentals of visual design.](Visual-Design-Texts)
