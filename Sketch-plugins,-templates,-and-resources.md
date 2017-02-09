@@ -13,6 +13,17 @@ This is a running list of helpful Sketch plugins for 18F visual designers. Pleas
 -  [Sketch Find and Replace](https://github.com/mscodemonkey/Sketch-Find-And-Replace) is a decent find and replace for selected layers, artboards, or pages. No regex functionality, though.
 -  [sketch-select-similar-layers](https://github.com/wonderbit/sketch-select-similar-layers) allows you to select layers with similar fill color, border color, border thickness, font and size, opacity, or blending mode — just as you would in Illustrator
 - [Sketch Runner](http://sketchrunner.com/) is like Spotlight for Sketch. Run common tasks, open files, jump to artboards, add and place symbols, run plugins, etc from a simple modal input.
+- [Sketch Copy Paste Position & Size](https://github.com/angistudio/sketch-copy-paste-position-size) — Copy and paste position and size attributes between objects.
+- [Butter](https://github.com/pberrecloth/butter-sketch-plugin) — Butt selected objects together or distribute them with common spacing.
+- [Font Packer](https://github.com/bigxixi/font-packer) — A Sketch plugin to collect font files used in your Sketch file.
+- [Place linked bitmap](https://github.com/frankko/Place-Linked-Bitmap) — Place an image that retains a link to the original file, allowing automatic updating
+
+### Untested plugins
+These could be worth trying!
+
+- [Consistency](https://github.com/getflourish/Consistency) — Helps you to create and apply shared styles and symbols. 
+- [sketch-styles-generator](https://github.com/lucaorio/sketch-styles-generator) — Generate hundreds of Sketch Shared Styles in a matter of seconds. 
+- [Silver Flows](http://silverflows.com) — Build Lightweight Mobile Prototypes, Directly in Sketch
 
 ## Templates
 
@@ -21,3 +32,6 @@ No templates yet!
 ## Resources
 
 - [Sketch newsletter](https://sketch.curated.co/) — Monthly tips and resources. Not at all bad.
+- [Sketch tricks newsletter](https://sketchtricks.com/) — Another newsletter. Tips "worth their weight in gold."
+- [Make flow arrows with ease.](https://blog.prototypr.io/fantastic-flow-arrows-for-sketch-a2b01545ff2d#.6vgfvo596) — This tutorial shows you how to make scalable, dynamic flow arrows for your UX flow charts and explainers.
+- [Design data with Sketch](http://ivomynttinen.com/blog/designing-data-with-sketch) — Good tips to keep in mind.
