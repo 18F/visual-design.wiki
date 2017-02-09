@@ -17,6 +17,7 @@ This is a running list of helpful Sketch plugins for 18F visual designers. Pleas
 - [Butter](https://github.com/pberrecloth/butter-sketch-plugin) — Butt selected objects together or distribute them with common spacing.
 - [Font Packer](https://github.com/bigxixi/font-packer) — A Sketch plugin to collect font files used in your Sketch file.
 - [Place linked bitmap](https://github.com/frankko/Place-Linked-Bitmap) — Place an image that retains a link to the original file, allowing automatic updating
+- [nudg.it](http://nudg.it/) — Set the default arrow increment without touching the command line.
 
 ### Untested plugins
 These could be worth trying!
