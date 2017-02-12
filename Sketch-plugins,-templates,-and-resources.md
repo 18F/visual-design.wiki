@@ -25,6 +25,7 @@ These could be worth trying!
 - [Consistency](https://github.com/getflourish/Consistency) — Helps you to create and apply shared styles and symbols. 
 - [sketch-styles-generator](https://github.com/lucaorio/sketch-styles-generator) — Generate hundreds of Sketch Shared Styles in a matter of seconds. 
 - [Silver Flows](http://silverflows.com) — Build Lightweight Mobile Prototypes, Directly in Sketch
+- [renamelt](https://github.com/rodi01/RenameIt) — Bulk rename layers and find/replace with variable options
 
 ## Templates
 
