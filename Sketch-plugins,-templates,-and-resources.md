@@ -26,6 +26,7 @@ These could be worth trying!
 - [sketch-styles-generator](https://github.com/lucaorio/sketch-styles-generator) — Generate hundreds of Sketch Shared Styles in a matter of seconds. 
 - [Silver Flows](http://silverflows.com) — Build Lightweight Mobile Prototypes, Directly in Sketch
 - [Rename It](https://github.com/rodi01/RenameIt) — Bulk rename layers and find/replace with variable options
+- [Shared Text Style](https://github.com/nilshoenson/shared-text-styles) — Import/Export/Update text styles from a common json file
 
 ## Templates
 
