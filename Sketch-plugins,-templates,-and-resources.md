@@ -27,6 +27,7 @@ These could be worth trying!
 - [Silver Flows](http://silverflows.com) — Build Lightweight Mobile Prototypes, Directly in Sketch
 - [Rename It](https://github.com/rodi01/RenameIt) — Bulk rename layers and find/replace with variable options
 - [Shared Text Style](https://github.com/nilshoenson/shared-text-styles) — Import/Export/Update text styles from a common json file
+- [Select Parent Artboards](https://github.com/nefaurk/select-parent-artboards) — easily select single or multiple artboards
 
 ## Templates
 
