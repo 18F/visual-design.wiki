@@ -1,3 +1,4 @@
+This list is transcribed from the original [Hackpad thread](https://hackpad.com/PHOTO-RESOURCES-FOR-FEDS-LfwuPegb6Ak).
 
 # Searchable government image archives
 - [USA.Gov Image Search](USA.Gov Image Search)
