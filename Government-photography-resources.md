@@ -1,7 +1,8 @@
 This list is transcribed from the original [Hackpad thread](https://hackpad.com/PHOTO-RESOURCES-FOR-FEDS-LfwuPegb6Ak).
 
 # Searchable government image archives
-- [USA.Gov Image Search](USA.Gov Image Search)
+- [USA.Gov Image Search](http://search.usa.gov/search/images?affiliate=usagov)
+  - Image search on USA.gov looks first through images from social media on government managed accounts before using Bing to search images on .gov and .mil webpages
 - [Flickr "U.S. Government Works" Search](https://www.flickr.com/search/?license=8) 
 - [Library of Congress - Prints & Photographs Online Catalog](http://www.loc.gov/pictures/)
 - [Defense Video & Imagery Distribution System](https://www.dvidshub.net/) 
@@ -28,6 +29,7 @@ This list is transcribed from the original [Hackpad thread](https://hackpad.com/
 - [National Park Service Flickr](https://www.flickr.com/photos/nationalparkservice/)
 - [National Register of Historic Places Flickr](https://www.flickr.com/photos/nationalregister/)
 - [National Science Foundation Flickr](https://www.flickr.com/photos/nsf_beta/)
+- [National Transportation Safety Board Flickr](https://www.flickr.com/photos/ntsb/)
 - [The U.S. Army Field Band](http://www.flickr.com/photos/tusafb)
 - [U.S. Agency for International Development Flickr](https://www.flickr.com/photos/usaid_images/)
 - [U.S. Department of Agriculture Flickr](https://www.flickr.com/photos/usdagov/)
