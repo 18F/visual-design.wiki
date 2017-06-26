@@ -1,11 +1,9 @@
-## 18F
-
-### Visual identity
+## 18F Visual Identity
 https://brand.18f.gov/
 
 
 
-## Projects
+## Partner Projects
 
 ### C2
 https://github.com/18F/C2/wiki/Visual-style-guide
