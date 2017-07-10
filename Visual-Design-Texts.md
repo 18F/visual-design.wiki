@@ -39,6 +39,7 @@ The following resources (for now, books) are intended to form a useful introduct
 - **Universal Principles of Design,** William Lidwell, Kritina Holde, and Jill Butler
 - **The ABCs of ▲ ■ ●,** Ellen Lupton 
 - **Design Writing Research,** Ellen Lupton and J. Abbott Miller
+- **Graphic Design: The New Basics,** Ellen Lupton
 - **Thinking with Type,** Ellen Lupton
 - **Meggs' History of Graphic Design**, Phillip Meggs
 - **The Graphic Artist and His Design Problems,** Josef Müller-Brockmann
