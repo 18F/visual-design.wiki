@@ -1,4 +1,4 @@
-The purpose of design principles are to provide guidance for applying and extending the 18F brand. They serve as a framework for evaluating potential design solutions against our values and priorities.
+The purpose of visual design principles is to provide guidance for applying and extending the 18F brand. They serve as a framework for evaluating potential design solutions against our core values and priorities.
 
 18F's visual design principles are intended to be applied to projects that should reflect the 18F brand, not work we do for our partners. 
 
@@ -24,4 +24,20 @@ Meet expectations before you raise them. Favor solutions from standards. Use com
 * Are the unique elements of the design necessary? Could an existing element be used instead?
 * Is the reason for design choices apparent? 
 * Does your design feel part of a considered visual system?
+
+## 4. Convince with soundness not loudness.
+Design with confidence and calmness by being honest and direct. Practice visual design with solid fundamentals, attention to detail, flexibility, and resilience. 
+* Is the layout of elements intuitive?
+* Does the design guide the viewer? Are you leveraging typographic styles?
+* Are there elements that get in the way of understanding?
+* Have you run spell check lately?
+* Is the tone honest, respectful, and inviting?
+* Does it exceed expectations for government?
+
+## 5. Keep questioning.
+Have opinions, express them, and be open to change. Question the principles — acknowledge their dynamic, iterative nature. Evolve alongside 18F’s people, culture, and core values. Push forward.
+* Is something missing? Is this an opportunity for the principles to grow?
+* Are these principles consistent with 18F’s organizational principles?
+* Do the decisions encouraged by these principles result in the desired outcomes for the folks using what we design?
+* Have you discussed any dissatisfaction with the principles with anyone? Why not?
 
