@@ -14,6 +14,13 @@ However, we know that it's (currently) a short list, and the styles may not fit 
 - In the public domain
 - [License](https://creativecommons.org/publicdomain/zero/1.0/)
 
+### [Font Awesome](http://fontawesome.io/)
+- Used in the [U.S. Web Design Standards](https://standards.usa.gov/)
+- Webfont and vector available
+- [License](http://fontawesome.io/license/)
+
+  > _Attribution is no longer required as of Font Awesome 3.0 but is much appreciated: "Font Awesome by Dave Gandy - http://fontawesome.io"._
+
 ### [Feather](https://feathericons.com/)
 - [MIT license](https://github.com/feathericons/feather/blob/master/LICENSE)
 - [GitHub repository](https://github.com/feathericons/feather)
