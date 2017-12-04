@@ -36,6 +36,7 @@
 ## Paid collections and services
 
 - [Picons](https://picons.me/)
+  - [Guide for using Picons at 18F](https://docs.google.com/a/gsa.gov/document/d/1AXruGbOQbVmQ2gyp0alMY_YCGt-2RQXCnOlJm9RcBuw/edit?usp=sharing) 🔏 Google Doc
 - [Heroicons](http://www.heroicons.com/)
 - [Icons8](https://icons8.com/)
 
