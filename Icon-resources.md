@@ -31,6 +31,7 @@
 ### [Orion Icon Library](https://orioniconlibrary.com/)
 
 - [License](https://orioniconlibrary.com/license)
+
   > _...you need to attribute our icon designs and add a required linkback when used in a commercial project.[...] When you use our icons in a project connected to a business and/or with the intent of generating a revenue, it is considered a commercial project. This can be making a website or mobile design for a client, or when the icons are used by a company on its website and marketing materials._
 
 ## Paid collections and services
