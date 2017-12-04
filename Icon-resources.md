@@ -1,6 +1,6 @@
 _This is a living document, please help us add to it._  
-- _If you are a member of the 18F experience design team, feel free to edit this post and add to the list directly._  
-- _If you are not a member of the 18F experience design team (or if you are, but would prefer not to edit yourself), please create an issue in this repository with your suggestions._
+- _If you are a member of the 18F Experience Design team, feel free to edit this post and add to the list directly._  
+- _If you are not a member of the 18F Experience Design team (or if you are, but would prefer not to edit yourself), please create an issue in this repository with your suggestions._
 
 ___
 
