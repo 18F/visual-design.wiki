@@ -1,3 +1,13 @@
+_This is a living document, please help us add to it._  
+- _If you are a member of the 18F experience design team, feel free to edit this post and add to the list directly._  
+- _If you are not a member of the 18F experience design team (or if you are, but would prefer not to edit yourself), please create an issue in this repository with your suggestions._
+
+___
+
+The following list groups icon sets by type of license. We strongly prefer open source and public domain icon sets because they align with 18F's values of shared, open resources. Functionally, they require less unique documentation and attribution licensing, which saves time and is easier to maintain. 
+
+However, we know that it's (currently) a short list, and the styles may not fit the look and feel of your project. When using icons sets that are not in the public domain, you _must_ make sure that they are correctly attributed. If your project is on GitHub, that attribution should appear in your project's `.LICENSE.md` file.
+
 ## Open source
 
 ### [CFPB Minicons](https://thenounproject.com/cfpb_minicons/)
@@ -36,7 +46,10 @@
 
 ## Paid collections and services
 
+We strongly recommend that this is an option of last resort. It's ok to use paid collections and services, but you should be prepared to justify why the exception is needed, and set aside time to pursue the standard procurement process needed to purchase them. 
+
 - [Picons](https://picons.me/)
+  - Although the 18F website currently uses this icon set, we intend to move away from it in favor of an open source set. If you must use Picons, please follow the detailed guide below.
   - [Guide for using Picons at 18F](https://docs.google.com/a/gsa.gov/document/d/1AXruGbOQbVmQ2gyp0alMY_YCGt-2RQXCnOlJm9RcBuw/edit?usp=sharing) 🔏 Google Doc
 - [Heroicons](http://www.heroicons.com/)
 - [Icons8](https://icons8.com/)
