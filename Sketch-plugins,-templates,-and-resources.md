@@ -5,7 +5,7 @@ This is a running list of helpful Sketch plugins for 18F visual designers. Pleas
 - [Craft](https://www.invisionapp.com/craft) is a collection of plugins by Invision, notably:
   - [Data](https://www.invisionapp.com/craft#data) allows you to incorporate data from web pages, APIs, and other files into your designs
   - [Duplicate](https://www.invisionapp.com/craft#duplicate) makes it easier to create rows, columns, and grids of repeated content, and works hand-in-hand with the Data plugin
-  - [Library](https://www.invisionapp.com/craft#library) allows you to share colors, styles, and objects between files. ⚠️  It's quite buggy, though, and doesn't work well with symbols.
+  - [Library](https://www.invisionapp.com/craft#library) allows you to share colors, styles, and objects between files.
 - [Color Contrast Analyser](https://github.com/getflourish/Sketch-Color-Contrast-Analyser) (so Euro!) is indispensable for ensuring that the colors used in our designs contrast sufficiently well to conform with [Section 508 guidelines](http://www.section508.va.gov/support/webdev/7_3.asp).
 - [Font Finder](http://sketchhunt.com/2016/07/19/font-finder-sketch-plugin-find-change-missing-fonts/) summarizes all of the fonts on a given set of artboards (i.e. sketch "page"), and lets you select layers which contain those fonts.
 - [Sketch Palettes](https://github.com/andrewfiorillo/sketch-palettes) is uber handy for sharing colors between Sketch files.
@@ -14,7 +14,6 @@ This is a running list of helpful Sketch plugins for 18F visual designers. Pleas
 -  [sketch-select-similar-layers](https://github.com/wonderbit/sketch-select-similar-layers) allows you to select layers with similar fill color, border color, border thickness, font and size, opacity, or blending mode — just as you would in Illustrator
 - [Sketch Runner](http://sketchrunner.com/) is like Spotlight for Sketch. Run common tasks, open files, jump to artboards, add and place symbols, run plugins, etc from a simple modal input.
 - [Sketch Copy Paste Position & Size](https://github.com/angistudio/sketch-copy-paste-position-size) — Copy and paste position and size attributes between objects.
-- [Butter](https://github.com/pberrecloth/butter-sketch-plugin) — Butt selected objects together or distribute them with common spacing.
 - [Font Packer](https://github.com/bigxixi/font-packer) — A Sketch plugin to collect font files used in your Sketch file.
 - [Place linked bitmap](https://github.com/frankko/Place-Linked-Bitmap) — Place an image that retains a link to the original file, allowing automatic updating
 - [nudg.it](http://nudg.it/) — Set the default arrow increment without touching the command line.
