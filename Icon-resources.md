@@ -56,8 +56,8 @@ However, we know that it's (currently) a short list, and the styles may not fit 
 We strongly recommend that this is an option of last resort. It's ok to use paid collections and services, but you should be prepared to justify why the exception is needed, and set aside time to pursue the standard procurement process needed to purchase them. 
 
 - [Picons](https://picons.me/)
-  - Although the 18F website currently uses this icon set, we intend to move away from it in favor of an open source set. If you must use Picons, please follow the detailed guide below.
-  - [Guide for using Picons at 18F](https://docs.google.com/a/gsa.gov/document/d/1AXruGbOQbVmQ2gyp0alMY_YCGt-2RQXCnOlJm9RcBuw/edit?usp=sharing) 🔏 Google Doc
+  - Although the 18F website currently uses this icon set for its own brand styles, we intend to move away from it in favor of an open source set. If you must use Picons, please follow the detailed guide below.
+  - [Guide for using Picons at 18F](https://docs.google.com/a/gsa.gov/document/d/1AXruGbOQbVmQ2gyp0alMY_YCGt-2RQXCnOlJm9RcBuw/edit?usp=sharing) 🔏 Google Doc.  
 - [Heroicons](http://www.heroicons.com/)
 - [Icons8](https://icons8.com/)
 
