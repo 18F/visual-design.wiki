@@ -1,6 +1,6 @@
 ## Resources
 
-* [[Project case studies]]
+* [[Visual design artifacts]]
 * [[Icon sets]]
 * [[Government photography]]
 * [[Color contrast tools]]
