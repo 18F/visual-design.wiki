@@ -7,6 +7,8 @@ This list is transcribed from the original [Hackpad thread](https://hackpad.com/
 - [Library of Congress - Prints & Photographs Online Catalog](http://www.loc.gov/pictures/)
 - [Defense Video & Imagery Distribution System](https://www.dvidshub.net/) 
 - [National Archives Online Catalog](https://catalog.archives.gov/)
+- [Yale Photogrammar](http://photogrammar.yale.edu/)
+  - Photographs from 1935 to 1945 created by the United States Farm Security Administration and Office of War Information (FSA-OWI) that pulls from the Library of Congress. Most photographs in this collection are considered to be in the public domain; however, labels on a few images indicate that they may be restricted.
 
 # Licensed for non-commercial re-use
 - [Creative Commons Image Search](https://search.creativecommons.org/)
