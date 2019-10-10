@@ -1,4 +1,5 @@
 ## References
+* [[For new visual designers]]
 * [[Visual design artifacts]]
 
 ## Tools
